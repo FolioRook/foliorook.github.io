@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>FolioRook · Free 5e character builder for Windows</title>
+  <meta name="description" content="Build standard, multiclass and gestalt characters, review your own rulebooks and plan encounters. Free Windows download with local saves and optional Atlas VTT integration.">
+  <link rel="icon" href="workshop-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body id="top">
+<a class="skip" href="#download">Skip to download</a>
+<header>
+  <div class="wrap mast">
+    <a class="wordmark" href="#top"><img src="workshop-mark.svg" alt="" width="42" height="42">FolioRook</a>
+    <nav aria-label="Page">
+      <a href="#turn">Try a turn</a>
+      <a href="#setup">Setup</a>
+      <a href="#atlas">Atlas VTT</a>
+      <a href="about.html#support">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="headline">
+    <div class="wrap">
+      <div class="intro">
+        <p class="kicker">Free desktop app <span aria-hidden="true">✦</span> Works offline</p>
+        <h1 id="headline">Build a 5e character</h1>
+        <p class="lead">Choose the included rules or bring your own books. Roll checks, cast spells and pick up next session with your spent slots saved.</p>
+        <a class="download" id="download" href="https://github.com/FolioRook/foliorook.github.io/releases/download/v1.45.1/foliorook-1.45.1-friends.zip" download>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
+          Download for Windows x64
+        </a>
+        <p class="meta">v1.45.1 · ZIP · 39.0 MB · Unsigned &nbsp;<a href="#verify">Verify file</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="turn" class="wrap example" aria-labelledby="turn-heading">
+    <div>
+      <p class="kicker">Player example</p>
+      <h2 id="turn-heading">Try a gestalt turn</h2>
+      <p>Rowan advances as a Fighter and a Wizard in parallel. Both classes share the higher spell slot capacity at each spell level.</p>
+      <p>Choose a step to see what happens to Rowan’s first-level slots. This example runs on the page and leaves your saves alone.</p>
+    </div>
+    <div class="sheet">
+      <div class="identity">
+        <span class="initial" aria-hidden="true">R</span>
+        <div><h3>Rowan</h3><p>Fighter 1 &amp; Wizard 1 · Gestalt</p></div>
+      </div>
+      <div class="practice" role="group" aria-label="Choose a step in Rowan’s example">
+        <input class="step" type="radio" name="stage" id="ready" checked><label for="ready">Ready</label>
+        <input class="step" type="radio" name="stage" id="cast"><label for="cast">Cast</label>
+        <input class="step" type="radio" name="stage" id="reopen"><label for="reopen">Reopen</label>
+        <input class="step" type="radio" name="stage" id="rest"><label for="rest">Long rest</label>
+        <div class="balance" role="status" aria-atomic="true">
+          <div class="pool">
+            <span>Level 1 slots</span>
+            <span class="pips" aria-hidden="true"></span>
+            <strong><span class="full">2</span><span class="spent">1</span> / 2</strong>
+          </div>
+          <p class="when-ready">Rowan starts with two shared slots. Choose <b>Cast</b> to use Magic Missile.</p>
+          <p class="when-cast">Casting <b>Magic Missile</b> spends one slot. After autosave, choose <b>Reopen</b>.</p>
+          <p class="when-reopen">Rowan still has one slot left. Choose <b>Long rest</b> to see the recovery.</p>
+          <p class="when-rest">The Long Rest restores the spent slot. Rowan has both slots available again.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features" aria-label="Workshop tools">
+    <div class="wrap columns">
+      <article>
+        <p class="kicker">Characters</p>
+        <h3>Check a modifier</h3>
+        <p>Build a single-class, multiclass or gestalt character. Open <strong>Why this number?</strong> beside a check to see the bonuses before rolling. Save as many characters as you like.</p>
+      </article>
+      <article>
+        <p class="kicker">Rulebooks</p>
+        <h3>Review a rule</h3>
+        <p>Import a selectable-text PDF, Markdown or plain text file you have permission to use. Check each proposal against its page. Image scans need text recognition first. Complex rules may need manual entry.</p>
+      </article>
+      <article>
+        <p class="kicker">Encounters</p>
+        <h3>Plan for the party</h3>
+        <p>Choose monsters by challenge rating. Compare estimated difficulty with the party’s remaining resources and earlier fights. Adjust for terrain, tactics and your table’s gestalt rules.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="setup" class="wrap guide" aria-labelledby="setup-heading">
+    <div>
+      <p class="kicker">Windows 10 or 11 · x64</p>
+      <h2 id="setup-heading">Start playing locally</h2>
+      <p>The workshop opens in your browser and saves on your computer. No account, subscription or separate installation of Node.js is required.</p>
+      <p>Local files work offline. Loading a public Homebrewery or GitHub link needs an internet connection.</p>
+    </div>
+    <div class="steps">
+      <details open>
+        <summary>First installation</summary>
+        <ol>
+          <li>Choose <strong>Extract All</strong> on the downloaded ZIP. Keep everything together. Open <strong>START HERE.html</strong> for the included guide.</li>
+          <li>Run <strong>FolioRook.exe</strong> from the extracted folder. Keep the launcher open during play.</li>
+          <li>Enter a name, choose <strong>Gestalt</strong> and select <strong>Create SRD starter build</strong> to try Rowan’s example. Choose <strong>Save character</strong> to enable autosave.</li>
+          <li>Under <strong>Spells</strong>, cast Magic Missile once. After autosave, reopen the sheet from <strong>Characters → Your characters</strong>.</li>
+        </ol>
+      </details>
+      <details>
+        <summary>Backups and upgrades</summary>
+        <ol>
+          <li>Save your character and choose <strong>Export → Download project JSON</strong>. Back up the campaign library, the encounter journal and any GM vault separately. Keep these files private.</li>
+          <li>Close older workshop tabs and the launcher. Extract the entire new ZIP into a fresh folder. Leave existing save locations in place, including folders named <strong>Beyond Table</strong>.</li>
+          <li>Open FolioRook and check a saved character before retiring the old copy. For an Obsidian update, close Obsidian first and follow <strong>INSTALL.md</strong>. Preserve your existing plugin settings.</li>
+        </ol>
+      </details>
+      <details>
+        <summary>Get help or report an issue</summary>
+        <p>Tell us which step failed, what you expected and whether you used the standalone app or Atlas. Include your version (this download is v1.45.1). Leave out campaign files, private books and invitations.</p>
+        <p><a href="about.html#support">Choose a support, privacy or rights address</a>. You can copy it into webmail or open your email app. No files are attached automatically.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="atlas" id="atlas" aria-labelledby="atlas-heading">
+    <div class="wrap">
+      <p class="kicker">Optional integration</p>
+      <h2 id="atlas-heading">Play from an Atlas token</h2>
+      <div class="notice">
+        <p>FolioRook for Atlas VTT is a community extension. It is not made, endorsed or supported by Atlas VTT or Atlas Online.</p>
+        <a href="about.html#support">Get help with FolioRook</a>
+      </div>
+      <div class="columns">
+        <article>
+          <h3>Player</h3>
+          <p>Choose <strong>Export → Download GM handoff</strong>. Review the file, then send it privately to your GM. Keep your full project backup to yourself.</p>
+        </article>
+        <article>
+          <h3>Game master</h3>
+          <p>Install the included plugin with Obsidian desktop and Atlas VTT. Open the handoff with matching reviewed rules. Preview and link a dedicated token, then assign it to the player.</p>
+        </article>
+        <article>
+          <h3>At the table</h3>
+          <p>Use <strong>Turn → Take an action</strong> on the assigned sheet. The standalone copy saves separately. Atlas Online handles remote play and requires separate GM hosting access.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap check" id="verify" aria-labelledby="check-heading">
+    <div>
+      <p class="kicker">Release 1.45.1</p>
+      <h2 id="check-heading">Verify your ZIP</h2>
+      <p>The Windows launcher is unsigned. Windows may display a warning. Only run files from a source you trust. A matching checksum verifies the file contents. The publisher’s identity remains unverified.</p>
+    </div>
+    <div class="digest">
+      <p>In PowerShell, open the download folder and run</p>
+      <code>Get-FileHash -Algorithm SHA256 .\foliorook-1.45.1-friends.zip</code>
+      <p>Compare the result with this SHA-256 value. If it differs, do not run the app.</p>
+      <code>bc2877815e4e147d72a9950461c1a8a70dfce182c317723300ac82ce55c8ef41</code>
+      <a href="https://github.com/FolioRook/foliorook.github.io/releases/download/v1.45.1/foliorook-1.45.1-friends.zip.sha256" download>Download checksum file</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap mast">
+    <a class="wordmark" href="#top"><img src="workshop-mark.svg" width="34" height="34" alt="">FolioRook</a>
+    <nav aria-label="Help and policies">
+      <a href="about.html#support">Support</a>
+      <a href="about.html#privacy">Privacy</a>
+      <a href="about.html#terms">Terms</a>
+      <a href="about.html#license">License</a>
+      <a href="about.html#credits">Credits</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
