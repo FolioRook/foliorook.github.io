@@ -35,7 +35,7 @@
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
           Download for Windows x64
         </a>
-        <p class="meta">v2.7.0 · ZIP · 47.2 MB · Unsigned &nbsp;<a href="#verify">Verify file</a></p>
+        <p class="meta">v2.7.0 · ZIP · 47.0 MB · Signed &nbsp;<a href="#verify">Verify file</a></p>
       </div>
     </div>
   </section>
@@ -169,13 +169,13 @@
     <div>
       <p class="kicker">Release 2.7.0</p>
       <h2 id="check-heading">Verify your ZIP</h2>
-      <p>The Windows launcher is unsigned. Windows may display a warning. Only run files from a source you trust. A matching checksum verifies the file contents. The publisher’s identity remains unverified.</p>
+      <p>The Windows launcher is signed with a Microsoft-verified certificate. To check it, right-click FolioRook.exe and choose Properties, then Digital Signatures. Windows SmartScreen may still warn while the new certificate builds a reputation. A matching checksum verifies the file contents.</p>
     </div>
     <div class="digest">
       <p>In PowerShell, open the download folder and run</p>
       <code>Get-FileHash -Algorithm SHA256 .\foliorook-2.7.0-friends.zip</code>
       <p>Compare the result with this SHA-256 value. If it differs, do not run the app.</p>
-      <code>3f2b49f4cbe987d8f869546f52a690af0f55354a9b7f4a748727656d66611ba8</code>
+      <code>8d4cd8eb6f227e9d6533a4bb316250e832e9d30cee733925c9c1779d9dffebe7</code>
       <a href="https://github.com/FolioRook/foliorook.github.io/releases/download/v2.7.0/foliorook-2.7.0-friends.zip.sha256" download>Download checksum file</a>
     </div>
   </section>
