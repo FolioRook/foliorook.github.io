@@ -73,7 +73,7 @@ header { border-bottom: 1px solid #ede5ff2b; }
 .meta { font-size: .86rem; color: #dcd4e6; margin-top: 1rem; }
 .meta a, .atlas a { color: #ffe2aa; }
 
-.example, .guide, .check {
+.example, .guide, .check, .store {
   display: grid;
   grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
   align-items: start;
@@ -145,6 +145,11 @@ li::marker { color: var(--violet); font-weight: 700; }
 .notice a { font-weight: 650; align-self: center; }
 .digest code { display: block; overflow-wrap: anywhere; font: .92rem/1.5 Consolas, monospace; background: #efe7f2; padding: .7rem 1rem; margin-block: .6rem 1rem; border-radius: .4rem; }
 .digest a { font-weight: 650; }
+.store-links { display: flex; flex-wrap: wrap; align-content: center; gap: 1rem; }
+.store-links a { display: inline-flex; align-items: center; min-height: 3rem; padding: .75rem 1.3rem; font-weight: 750; text-decoration: none; border-radius: .55rem; }
+.store-links .buy { color: var(--paper); background: var(--violet); }
+.store-links .buy:hover { background: #432a66; }
+.store-links .tip { color: var(--violet); border: 2px solid var(--violet); }
 footer .mast { padding-block: 1.5rem; }
 
 @media (max-width: 122rem) {
@@ -154,10 +159,10 @@ footer .mast { padding-block: 1.5rem; }
   .intro { width: 48%; }
   .hero { background-position: center, center, 52% center; }
   .hero .wrap { min-height: 27rem; }
-  .example, .guide, .check { gap: 2.5rem; }
+  .example, .guide, .check, .store { gap: 2.5rem; }
 }
 @media (max-width: 52rem) {
-  .example, .guide, .check, .columns { grid-template-columns: 1fr; gap: 1.6rem; }
+  .example, .guide, .check, .store, .columns { grid-template-columns: 1fr; gap: 1.6rem; }
   .wrap { width: min(90%, 38rem); }
   .intro { padding-block: 2rem; width: 100%; }
   .hero { background-image: linear-gradient(0deg,#17162f 0%,transparent 28%), url("tidewatch.svg"); background-size: 100% 39vw, 130% auto; background-position: center top, 84% top; }
